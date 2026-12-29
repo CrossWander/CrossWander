@@ -10,7 +10,7 @@
 ###
 
 <div align="center">
-  <h3>💻 .NET Developer | Software Engineer | C#, ASP.NET Core, gRPC, SQL Server, MongoDB, WPF | 🛰️ Dnipro UA <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="50"></h3>
+  <h3>💻 .NET Developer | Software Engineer | 🛰️ Dnipro, UA <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="50"></h3>
 
   <p>
     <a href="mailto:dikalopavel@gmail.com" target="_blank">
@@ -34,7 +34,7 @@
 <p align="left">Hello! I am an experienced .NET developer.
 Over the past years, I have been involved in developing and maintaining various projects, ranging from web applications and services based on .NET Core and Web API to applications using WPF technologies for the Windows platform. My experience includes working with both relational and non-relational databases, such as MS SQL and MongoDB, as well as implementing complex business logic using various patterns and architectural solutions.
 
-I also make my own desktop and web apps. Right now I'm working on <a href="https://github.com/CrossWander/Soroka">Soroka</a>, other projects are pinned below. </p> </p>
+I also make my own desktop and web apps. Right now I'm working on <a href="https://github.com/CrossWander/Soroka">Soroka</a>, other projects are pinned below. </p>
 
 ###
 
